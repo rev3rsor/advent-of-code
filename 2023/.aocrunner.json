@@ -1,0 +1,357 @@
+{
+  "version": 1,
+  "year": 2023,
+  "language": "ts",
+  "days": [
+    {
+      "part1": {
+        "solved": true,
+        "result": "55816",
+        "attempts": [],
+        "time": 0.285833
+      },
+      "part2": {
+        "solved": true,
+        "result": "54980",
+        "attempts": [],
+        "time": 1.401375
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "2204",
+        "attempts": [],
+        "time": 0.220625
+      },
+      "part2": {
+        "solved": true,
+        "result": "71036",
+        "attempts": [],
+        "time": 0.564
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "526404",
+        "attempts": [],
+        "time": 0.99575
+      },
+      "part2": {
+        "solved": true,
+        "result": "84399773",
+        "attempts": [],
+        "time": 2.522041
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "24706",
+        "attempts": [],
+        "time": 1.310958
+      },
+      "part2": {
+        "solved": true,
+        "result": "13114317",
+        "attempts": [],
+        "time": 0.943333
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "340994526",
+        "attempts": [],
+        "time": 2.286
+      },
+      "part2": {
+        "solved": false,
+        "result": "340994526",
+        "attempts": [],
+        "time": 3.298666
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "170000",
+        "attempts": [],
+        "time": 0.046042
+      },
+      "part2": {
+        "solved": true,
+        "result": "20537782",
+        "attempts": [],
+        "time": 7.240167
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "248105065",
+        "attempts": [],
+        "time": 28.155458
+      },
+      "part2": {
+        "solved": true,
+        "result": "249515436",
+        "attempts": [],
+        "time": 13.377708
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "15517",
+        "attempts": [],
+        "time": 3.983541
+      },
+      "part2": {
+        "solved": true,
+        "result": "14935034899483",
+        "attempts": [],
+        "time": 114873.98325
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "2174807968",
+        "attempts": [],
+        "time": 1.678542
+      },
+      "part2": {
+        "solved": true,
+        "result": "1208",
+        "attempts": [],
+        "time": 1.500334
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "6812",
+        "attempts": [],
+        "time": 3.271417
+      },
+      "part2": {
+        "solved": true,
+        "result": "527",
+        "attempts": [],
+        "time": 297.071042
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "9177603",
+        "attempts": [],
+        "time": 14.356625
+      },
+      "part2": {
+        "solved": true,
+        "result": "632003913611",
+        "attempts": [],
+        "time": 14.291209
+      }
+    },
+    {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    }
+  ]
+}

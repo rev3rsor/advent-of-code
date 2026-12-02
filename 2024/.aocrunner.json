@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "year": 2024,
+  "language": "ts",
+  "days": [
+    {
+      "part1": {
+        "solved": true,
+        "result": "3714264",
+        "attempts": [],
+        "time": 0.798125
+      },
+      "part2": {
+        "solved": true,
+        "result": "18805872",
+        "attempts": [],
+        "time": 0.336
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "572",
+        "attempts": [],
+        "time": 0.896167
+      },
+      "part2": {
+        "solved": true,
+        "result": "612",
+        "attempts": [],
+        "time": 3.54625
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "155955228",
+        "attempts": [],
+        "time": 0.203583
+      },
+      "part2": {
+        "solved": true,
+        "result": "100189366",
+        "attempts": [],
+        "time": 0.162125
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "2500",
+        "attempts": [],
+        "time": 2.905084
+      },
+      "part2": {
+        "solved": true,
+        "result": "1933",
+        "attempts": [],
+        "time": 1.12075
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "5166",
+        "attempts": [],
+        "time": 27.638875
+      },
+      "part2": {
+        "solved": true,
+        "result": "4679",
+        "attempts": [],
+        "time": 36.296459
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "5162",
+        "attempts": [],
+        "time": 27.025667
+      },
+      "part2": {
+        "solved": true,
+        "result": "1909",
+        "attempts": [
+          "1971",
+          "1970",
+          "1969"
+        ],
+        "time": 184.878584
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "3598800864292",
+        "attempts": [
+          "3315366262833"
+        ],
+        "time": 34.403167
+      },
+      "part2": {
+        "solved": true,
+        "result": "340362529351427",
+        "attempts": [],
+        "time": 3978.169333
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "400",
+        "attempts": [],
+        "time": 0.575458
+      },
+      "part2": {
+        "solved": true,
+        "result": "1280",
+        "attempts": [],
+        "time": 3.262
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "6446899523367",
+        "attempts": [],
+        "time": 1.031083
+      },
+      "part2": {
+        "solved": true,
+        "result": "6478232739671",
+        "attempts": [],
+        "time": 14171.505125
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "786",
+        "attempts": [],
+        "time": 5.185666
+      },
+      "part2": {
+        "solved": true,
+        "result": "1722",
+        "attempts": [],
+        "time": 3.639084
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "213625",
+        "attempts": [],
+        "time": 69.522917
+      },
+      "part2": {
+        "solved": true,
+        "result": "252442982856820",
+        "attempts": [],
+        "time": 100.605042
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "1533024",
+        "attempts": [],
+        "time": 18.119875
+      },
+      "part2": {
+        "solved": true,
+        "result": "910066",
+        "attempts": [
+          "1288695"
+        ],
+        "time": 33.206917
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "29436",
+        "attempts": [],
+        "time": 1.321208
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "226179492",
+        "attempts": [],
+        "time": 1.2145
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "1398947",
+        "attempts": [],
+        "time": 625.229333
+      },
+      "part2": {
+        "solved": true,
+        "result": "1397393",
+        "attempts": [],
+        "time": 274.867084
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "111480",
+        "attempts": [],
+        "time": 20.427792
+      },
+      "part2": {
+        "solved": true,
+        "result": "529",
+        "attempts": [],
+        "time": 7419.660458
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "7,4,2,0,5,0,5,3,7",
+        "attempts": [
+          "7,7,7,7,5,7,5,7,7"
+        ],
+        "time": 0.05075
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "314",
+        "attempts": [],
+        "time": 45.66325
+      },
+      "part2": {
+        "solved": true,
+        "result": "15,20",
+        "attempts": [],
+        "time": 3975.136791
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "280",
+        "attempts": [],
+        "time": 213.941
+      },
+      "part2": {
+        "solved": true,
+        "result": "606411968721181",
+        "attempts": [],
+        "time": 82.754291
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "1289",
+        "attempts": [],
+        "time": 130075.185125
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "20401393616",
+        "attempts": [],
+        "time": 35.196583
+      },
+      "part2": {
+        "solved": true,
+        "result": "2272",
+        "attempts": [],
+        "time": 46729.53
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "1314",
+        "attempts": [],
+        "time": 856.659875
+      },
+      "part2": {
+        "solved": false,
+        "result": "be,bb,ha,ge,cf,ny,fl,lf,rg,wk,as,hj,mw,af,dn,pe,zo,ik,tl,qe,wc,xm,dz,hp,io,ht,je,pv,qf,yu,hd,eb,tp,el,hn,tw,lb,kd,bp,dd,og,gv,dp,yj,jx,sk,pn,ey,qr,ak,rs,rr,yb,zv,rn,fv,tz,zy,hg,ps,um,xi,ta,vd,rx,jm,rm,la,ne,ji,jl,ch,eg,ok,ol,ul,ho,mg,dm,ej,or,vx,pd,ou,qm,zm,zt,nk,kv,vh,jc,wi,im,ud,dg,zb,az,ds,tx,qu,ov,fk,bk,tv,bm,at,vw,mn,ns,fp,ty,xj,dw,yd,ai,da,kr,hu,yi,ws,cj,yz,oa,na,jg,kt,vy,kc,bj,rd,go,ko,nw,qi,uc,lh,py,mp,yf,pt,wr,mi,xw,cb,lv,kq,cy,br,pj,rt,xk,rz,nj,wq,gf,mf,hy,ln,ya,pr,kh,xg,hc,ca,nd,do,fi,ag,dy,hq,zn,ex,up,rr,sd,lw,lz,ef,gw,wy,jp,kf,xa,gr,oy,th,hk,ng,xq,mj,iq,uz,yl,lk,pw,hh,ui,he,jf,pf,gu,kr,vq,rc,fr,fo,hv,ye,ri,fj,fw,hr,ay,km,ct,sc,hi,wd,mp,ss,ll,qx,vu,ep,ku,rh,oi,vl,bl,xd,yr,kb,qn,ah,mh,ip,de,wt,wn,te,id,bs,nb,sb,dk,sv,td,go,yp,tg,ub,xp,ww,sx,dc,en,bq,hs,yt,av,xr,ql,di,dj,gl,hf,pl,vk,qq,mv,ff,bl,yv,st,sh,ap,zu,aa,eo,ig,ip,ua,vf,co,qs,hl,wb,cs,yw,li,xn,tu,kb,nc,ck,gt,gp,gz,om,jb,fe,xb,of,zs,jn,os,wt,de,sv,td,wn,nb,te,mh,dk,yp,go,bs,sb,jw,nt,tj,ga,hw,bu,bg,ce,ox,nf,wp,uu,bb,be,wk,cf,lf,ha,ge,ny,rg,mw,hj,af,fl,aq,qn,xd,yr,vu,oi,ep,vl,ss,ll,qx,rh,ku,zl,yc,mk,ms,po,as,fh,qf,yy,bi,rb,cg,hi,fq,jv,xk,wq,gf,br,hy,cy,mf,rz,lv,pj,nj,az,rt,gh,pz,mx,aw,ky,bv,ru,tn,vo,le,oz,ao,mo,is,ec,iy,zw,nn,ic,oe,ks,ad,fc,on,bw,lm,ln,do,ya,pr,xg,ca,kh,fi,ex,hc,nd,dy,hq,ht,pe,tp,el,yu,tw,eb,kd,hn,hd,dd,gv,lb,og,bp,ts,uy,kq,ma,vr,ah,bj,up,pb,cu,hm,wd,ii,we,je,wc,rd,qe,pv,hp,dz,tl,ik,io,xm,dn,xy,qu,ud,zb,jc,im,vh,kv,wi,ds,dg,zt,tx,nk,la,xi,ch,ps,jm,ji,ne,rx,um,ta,vd,hg,rm,so,tt,ns,px,yo,zi,vs,xt,yx,yk,rl,mq,wu,wr,jy,ti,cd,ih,ov,nv,sp,yl,iv,es,ow,lt,kw,lk,ui,uz,mj,pf,hh,jf,gu,iq,vq,pw,he,kr,wo,eg,ee,au,vn,op,cn,no,lo,qm,kz,to,jo,rf,qj,zk,md,pi,qt,sn,it,su,uk,wg,oq,ty,yi,an,et,lz,lw,ng,sd,hk,gw,wy,kf,jp,xa,oy,gr,ef,bo,kc,jg,vy,ws,oa,kt,cj,yz,na,bk,hu,mg,nx,zp,sq,qv,hz,lg,vx,zn,wa,rj,dq,nh,lj,fg,ut,se,jz,sy,hx,qd,mt,ur,gd,us,ve,nw,ea,dp,xz,jx,xc,nm,dh,xu,kl,lp,sf,uh,mz,vi,uw,df,fr,sc,jt,qz,xe,kj,gi,pc,er,il,dx,tb,gs,wl,oh,xq,tf,ob,pa,gq,un,yn,nu,or,ax,fo,mp,pt,xw,py,mi,uc,fa,qi,lh,cb,ko,yf,ri,at,yd,ai,fp,bm,xj,dw,mn,vw,tv,da,sw,ym,si,fz,uf,bz,id,xl,zj,gb,vz,wh,kn,fv,mm,vt,jd,ba,gj,uo,ia,bc,qk,if,lc,th,zy,jq,ls,pn,qr,zv,rn,yb,rs,sk,tz,zm,ey,rr,ak,ye,hv,vc,in,mr,ux,ez,pg,by,va,cz,zo,wv,rc,fj,fw,hr,ay,km,ct,za,ol,ev,jr,lq,am,jh,js,sj,zd,xv,ok,kp,vp,ke,iu,kk,yj,ew,ag,dl,fk,ej,ho,pd,ul,jl,ou,dm,uk,it,pi,md,wg,zk,qj,qt,ti,sn,rf,jo,su,up,no,wu,yx,mq,vs,zi,tt,yk,yo,rl,xt,px,vr,ee,so,qz,jq,mo,lq,am,js,za,vc,jr,jh,ev,sj,xv,zd,pz,ur,mn,lo,to,qm,au,op,eg,wo,vn,no,jy,cn,kz,hz,ke,va,bc,vd,nw,ko,qd,mt,us,ea,sy,dp,jz,kw,hx,ve,gd,fo,rc,hv,sc,fj,hr,ct,ye,ay,km,ri,fw,fr,ia,pf,ne,ta,xi,um,rm,ji,jm,ch,hg,rx,la,ps,gu,vt,cb,xz,mm,uo,th,qk,lc,jd,if,zy,yd,uc,mi,lh,yf,wr,qi,fa,pt,py,xw,mp,kk,fk,ut,vp,ba,yj,ag,ls,kp,dl,ho,iu,ew,wi,ud,qu,zt,zb,jc,nk,kv,ds,tx,dg,gj,im,vh",
+        "attempts": [],
+        "time": 9.742
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "42883464055378",
+        "attempts": [],
+        "time": 4.340584
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    },
+    {
+      "part1": {
+        "solved": true,
+        "result": "3155",
+        "attempts": [],
+        "time": 3.836334
+      },
+      "part2": {
+        "solved": false,
+        "result": null,
+        "attempts": [],
+        "time": null
+      }
+    }
+  ]
+}
