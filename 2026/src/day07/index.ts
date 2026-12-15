@@ -67,8 +67,114 @@ const part1 = (rawInput: string) => {
 // checking the required variable in any position in the instruction, not just the first
 const part2 = (rawInput: string) => {
   const input = parseInput(rawInput);
+  const instructions = input.split("\n");
 
-  return;
+  const checkedInstructions: string[] = [];
+
+  const coefficients: { [key: string]: number } = { X: 1 };
+  let offset = [0, 0];
+
+  const iterate = (
+    loc: string,
+  ): { coefficients: [string, number][]; offset: [number, number] } | null => {
+    const instruction = instructions.find(
+      (instruction) =>
+        new RegExp(`\\b${loc}\\b`).test(instruction) &&
+        !checkedInstructions.includes(instruction),
+    )!;
+
+    checkedInstructions.push(instruction);
+
+    if (!instruction) {
+      console.log(checkedInstructions);
+      return null;
+    }
+
+    const match1 = instruction.match(/^([A-Z]+) is at (\d+),(\d+)$/);
+    if (match1) {
+      const x = Number(match1[2]);
+      const y = Number(match1[3]);
+      return { coefficients: [], offset: [x, y] };
+    }
+
+    const match2 = instruction.match(
+      /^([A-Z]+) is ([+-]\d+),([+-]\d+) from ([A-Z]+)$/,
+    );
+    if (match2) {
+      const [newLocation, sign] =
+        match2[1] === loc ? [match2[4], -1] : [match2[1], 1];
+
+      return {
+        coefficients: [[newLocation, 1]],
+        offset: [Number(match2[2]) * sign, Number(match2[3]) * sign],
+      };
+    }
+
+    const match3 = instruction.match(
+      /^([A-Z]+) is between ([A-Z]+) and ([A-Z]+)$/,
+    );
+    if (match3) {
+      if (match3[1] === loc) {
+        return {
+          coefficients: [
+            [match3[2], 0.5],
+            [match3[3], 0.5],
+          ],
+          offset: [0, 0],
+        };
+      }
+
+      const newLocation = match3[2] === loc ? match3[3] : match3[2];
+
+      return {
+        coefficients: [
+          [match3[1], 2],
+          [newLocation, -1],
+        ],
+        offset: [0, 0],
+      };
+    }
+
+    return {
+      coefficients: [],
+      offset: [0, 0],
+    };
+  };
+
+  while (
+    !Object.values(coefficients).every((coefficient) => coefficient === 0)
+  ) {
+    const before = String(coefficients);
+
+    Object.entries(coefficients).forEach(([location, coefficient]) => {
+      const result = iterate(location);
+
+      if (!result) {
+        return;
+      }
+
+      const { coefficients: newCoefficients, offset: newOffset } = result;
+
+      newCoefficients.forEach(([newLocation, newCoefficient]) => {
+        if (!(newLocation in coefficients)) {
+          coefficients[newLocation] = 0;
+        }
+        coefficients[newLocation] += newCoefficient * coefficient;
+        if (coefficients[newLocation] === 0) {
+          delete coefficients[newLocation];
+        }
+      });
+
+      delete coefficients[location];
+
+      offset = [
+        offset[0] + coefficient * newOffset[0],
+        offset[1] + coefficient * newOffset[1],
+      ];
+    });
+  }
+
+  return String(offset);
 };
 
 run({

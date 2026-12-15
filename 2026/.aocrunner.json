@@ -149,10 +149,10 @@
     },
     {
       "part1": {
-        "solved": false,
-        "result": null,
+        "solved": true,
+        "result": "17278216",
         "attempts": [],
-        "time": null
+        "time": 0.093959
       },
       "part2": {
         "solved": false,
