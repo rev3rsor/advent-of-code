@@ -40,13 +40,13 @@
         "solved": true,
         "result": "17430",
         "attempts": [],
-        "time": 0.307583
+        "time": 0.281916
       },
       "part2": {
-        "solved": false,
-        "result": null,
+        "solved": true,
+        "result": "171975854269367",
         "attempts": [],
-        "time": null
+        "time": 0.945375
       }
     },
     {

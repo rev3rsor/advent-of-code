@@ -24,7 +24,29 @@ const part1 = (rawInput: string) => {
 const part2 = (rawInput: string) => {
   const rows = parseInput(rawInput);
 
-  return;
+  return rows.reduce((sum, row) => {
+    const requiredDigits = 12;
+    const digits: number[] = [];
+
+    let cumulativeStartIndex = 0;
+    let rowToCheck = row.slice(0, row.length - requiredDigits + 1);
+
+    while (digits.length < requiredDigits) {
+      const localMax = Math.max(...rowToCheck);
+      const indexOfMax = rowToCheck.indexOf(localMax);
+      digits.push(localMax);
+
+      cumulativeStartIndex += indexOfMax + 1;
+      rowToCheck = row.slice(
+        cumulativeStartIndex,
+        row.length - requiredDigits + digits.length + 1,
+      );
+    }
+
+    const value = Number(digits.join(""));
+
+    return sum + value;
+  }, 0);
 };
 
 run({
